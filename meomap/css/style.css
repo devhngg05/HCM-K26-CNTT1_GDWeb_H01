@@ -298,3 +298,70 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+.hero {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+.card {
+  flex-direction: column;
+}
+
+.card-img {
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+.newsletter input {
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex-direction: row;
+  }
+
+  .card-img {
+    flex: 0 0 40%;
+    width: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 48%;
+  }
+}
