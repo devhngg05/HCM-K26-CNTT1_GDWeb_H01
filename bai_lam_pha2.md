@@ -6,6 +6,7 @@
 - **Link repository:** https://github.com/devhngg05/HCM-K26-CNTT1_GDWeb_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+  https://share.gemini.google/P1u9AuoQi4co
 
 ## 4.7. Responsive mobile-first
 
